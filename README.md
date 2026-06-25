@@ -1,5 +1,9 @@
-## Hi there 👋
+## Hi I'm Darío Zamudio. Now i'm studying aerospace engineering 👋
+Me apasiona el desarrollo de circuitos electrónicos, la física y la mecánica de fluidos. 
 
+### Algo sobre mi 
+Cuento con experiencia práctica en diseño en SolidWorks, soldadura electrónica y programación en Python, lo que me permitió desarrollar una red neuronal para la predicción de planos orbitales de satélites. 
+He participado en proyectos de aerodinámica activa para motociclismo y llegué a la penúltima etapa del concurso mundial de CanSats del PEU. Además, fui staff en la Noche de las Estrellas 2026. Cuento con un nivel de inglés C1 y un italiano B1, y busco seguir creando soluciones tecnológicas innovadoras en el sector académico y profesional.
 <!--
 **DarioZV2923/DarioZV2923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
